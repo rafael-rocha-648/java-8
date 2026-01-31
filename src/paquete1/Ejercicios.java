@@ -430,13 +430,14 @@ public class Ejercicios {
 
         System.out.println("Ingresa una contraseña de 10 a 20 caracteres e incluye almenos uno de estos caracteres: @, *, -:");
         String contraseña = sc.nextLine();
+        boolean contraseñavalida = false;
         
         if (contraseña.length()>=10 && contraseña.length()<=20) {
 
             for (int i=0; i<=contraseña.length(); i++){
 
-                if (cadena.charAt(i)=='@' || cadena.charAt(i)=='*' || cadena.charAt(i)=='-' ||) {
-                    boolean contraseñavalida = true;
+                if (contraseña.charAt(i)=='@' || contraseña.charAt(i)=='*' || contraseña.charAt(i)=='-') {
+                    contraseñavalida = true;
 
                 }
 
